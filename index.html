@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bidirectional Rich Text Sync</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="host-body">
+    <div class="container">
+        <header>
+            <h1>Bidirectional Sync</h1>
+            <p>Real-time rich text editor synchronization across isolated contexts</p>
+        </header>
+
+        <main class="frames-container">
+            <div class="frame-wrapper">
+                <div class="frame-header">
+                    <span>Frame A</span>
+                    <div class="sync-indicator" id="indicator-a"></div>
+                </div>
+                <iframe src="editor.html" id="frame-a" title="Editor A"></iframe>
+            </div>
+            
+            <div class="frame-wrapper">
+                <div class="frame-header">
+                    <span>Frame B</span>
+                    <div class="sync-indicator" id="indicator-b"></div>
+                </div>
+                <iframe src="editor.html" id="frame-b" title="Editor B"></iframe>
+            </div>
+        </main>
+
+        <aside class="action-log-panel">
+            <h2>Action Log</h2>
+            <div id="action-log" class="action-log"></div>
+        </aside>
+    </div>
+    <script src="host.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+</head>
+<body class="editor-body">
+    <div class="editor-container">
+        <div class="toolbar">
+            <button class="toolbar-btn" data-action="bold" title="Bold (Ctrl+B)">
+                <span class="material-icons-round">format_bold</span>
+            </button>
+            <button class="toolbar-btn" data-action="italic" title="Italic (Ctrl+I)">
+                <span class="material-icons-round">format_italic</span>
+            </button>
+            <button class="toolbar-btn" data-action="strikeThrough" title="Strikethrough">
+                <span class="material-icons-round">format_strikethrough</span>
+            </button>
+            <div class="sync-badge" id="sync-badge">Synced</div>
+        </div>
+        <div id="editor" class="content-editable" contenteditable="true" spellcheck="false">
+            <p>The <strong>quick</strong> brown fox jumps over the lazy dog.</p>
+        </div>
+    </div>
+    <script src="editor.js"></script>
+</body>
+</html>
